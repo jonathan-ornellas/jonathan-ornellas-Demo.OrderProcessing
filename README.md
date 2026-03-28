@@ -17,6 +17,8 @@ API REST para gerenciamento e cálculo de impostos de pedidos, utilizando arquit
 
 Projeto organizado em arquitetura hexagonal (Ports & Adapters):
 
+![Arquitetura do Projeto](docs/images/ArquiteturaProjeto.png)
+
 ```
 src/
 ├── Demo.OrderProcessing.Domain          # Entidades, Enums, Ports (interfaces), Strategy
