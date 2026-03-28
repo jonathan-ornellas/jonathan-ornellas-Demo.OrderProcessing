@@ -159,6 +159,10 @@ O projeto inclui stack completa de observabilidade, provisionada automaticamente
 - **Loki** — Agrega logs estruturados enviados pelo Serilog
 - **Grafana** — Dashboard pré-configurado com 8 painéis: request rate, latência P95, distribuição de status codes, taxa de erros, requests ativas, P50 vs P99, logs da aplicação e logs de erro
 
+### Dashboard Grafana
+
+![Grafana Dashboard](docs/images/DashBoardGrafana.png)
+
 ## Estrutura de Branches (Git Flow)
 
 - `main` — produção
